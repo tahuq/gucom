@@ -1,0 +1,5 @@
+{
+  "name": "gucom",
+  "version": "0.1.0",
+  "description": "Short id checks for UUIDs and IDs (typescript, single file, no dependencies)"
+}
